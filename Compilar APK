@@ -24,5 +24,4 @@
         uses: actions/upload-artifact@v4
         with:
           name: app-debug-apk
-          path: app/build/outputs/apk/deb
-ug/*.apk
+         path: "**/build/outputs/apk/**/*.apk"
